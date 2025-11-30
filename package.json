@@ -1,7 +1,15 @@
 {
-  "name": "photography-website",
-  "version": "0.1.0",
-  "private": true,
+  "name": "photography-portfolio-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive photography portfolio website built with React showcasing professional photography services",
+  "author": "Alex Johnson Photography",
+  "homepage": "https://yourusername.github.io/photography-website",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/photography-website.git"
+  },
+  "keywords": ["photography", "portfolio", "react", "responsive", "wedding", "portrait", "landscape"],
+  "license": "MIT",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
@@ -9,6 +17,7 @@
     "@testing-library/user-event": "^13.5.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6",
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },

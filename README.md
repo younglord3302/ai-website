@@ -1,70 +1,124 @@
-# Getting Started with Create React App
+# Photography Portfolio Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive photography portfolio website built with React. This website showcases the work of Alex Johnson, a professional photographer specializing in portraits, weddings, and landscape photography.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- **Responsive Design**: Fully responsive layout that works on all devices
+- **Multiple Categories**: Organized gallery with portrait, wedding, and landscape photography
+- **Interactive Gallery**: Beautiful image gallery with hover effects and smooth transitions
+- **Contact Integration**: Contact form and booking system for client inquiries
+- **Modern UI**: Clean, professional design with smooth animations and transitions
+- **SEO Optimized**: Proper meta tags and semantic HTML for better search visibility
 
-### `npm start`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React 19** - Modern React with hooks and functional components
+- **React Router** - Client-side routing for seamless navigation
+- **CSS3** - Custom styling with modern CSS features
+- **Create React App** - Build setup and development environment
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Make sure you have Node.js (version 14 or higher) installed on your machine.
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/photography-website.git
+   cd photography-website
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Start the development server:
+   ```bash
+   npm start
+   ```
 
-### `npm run eject`
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to view the website.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Build for Production
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm run build
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This will create an optimized production build in the `build` folder.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📁 Project Structure
 
-## Learn More
+```
+photography-website/
+├── public/
+│   ├── index.html
+│   ├── manifest.json
+│   └── robots.txt
+├── src/
+│   ├── components/
+│   │   ├── Header.js/css
+│   │   ├── Homepage.js/css
+│   │   ├── Gallery.js/css
+│   │   ├── About.js/css
+│   │   ├── Contact.js/css
+│   │   └── Booking.js/css
+│   ├── mockData.js
+│   ├── App.js/css
+│   └── index.js
+├── package.json
+└── README.md
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📄 Pages
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **Homepage**: Hero section with call-to-action and featured work
+- **Gallery**: Filterable photo gallery with categories (Portrait, Wedding, Landscape)
+- **About**: Photographer biography and experience
+- **Contact**: Contact form and business information
+- **Booking**: Client booking system
 
-### Code Splitting
+## 🎨 Customization
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Adding New Photos
 
-### Analyzing the Bundle Size
+Edit `src/mockData.js` to add new photos to the gallery:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```javascript
+{
+  id: 10,
+  category: 'portrait',
+  title: 'New Photo Title',
+  url: 'path/to/image.jpg',
+  description: 'Photo description'
+}
+```
 
-### Making a Progressive Web App
+### Styling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+All component styles are located in their respective `.css` files within the `src/components/` directory. The main app styles are in `src/App.css`.
 
-### Advanced Configuration
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-### Deployment
+## 📝 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-### `npm run build` fails to minify
+## 📞 Contact
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Alex Johnson**
+- Email: alex@photography.com
+- Phone: +1 (555) 123-4567
+- Instagram: [@alexjohnsonphoto](https://instagram.com/alexjohnsonphoto)
+- Website: [alexjohnsonphotography.com](https://alexjohnsonphotography.com)
