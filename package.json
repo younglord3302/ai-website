@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "A modern, responsive photography portfolio website built with React showcasing professional photography services",
   "author": "Alex Johnson Photography",
-  "homepage": "https://yourusername.github.io/photography-website",
+  "homepage": "https://younglord3302.github.io/ai-website",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/photography-website.git"
+    "url": "https://github.com/younglord3302/ai-website.git"
   },
   "keywords": ["photography", "portfolio", "react", "responsive", "wedding", "portrait", "landscape"],
   "license": "MIT",

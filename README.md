@@ -28,8 +28,8 @@ Make sure you have Node.js (version 14 or higher) installed on your machine.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/photography-website.git
-   cd photography-website
+   git clone https://github.com/younglord3302/ai-website.git
+   cd ai-website
    ```
 
 2. Install dependencies:
@@ -55,7 +55,7 @@ This will create an optimized production build in the `build` folder.
 ## 📁 Project Structure
 
 ```
-photography-website/
+ai-website/
 ├── public/
 │   ├── index.html
 │   ├── manifest.json
